@@ -1,7 +1,8 @@
 # AstroStatus
  Check the status of you favorites astronomical services!
 
-When you use several services in your daily life codes is very normal get errors. Trying to avoid this errors doing a correct seleccition of the avaible services is easier if you have ``AstroStatus``. Within a single run script in your terminal you will available to know every astronomical service status (also their common mirrors.)
+When you use several services in your daily scripts is very normal get errors. Avoiding these errors by selecting the right available service becomes much easier with ``AstroStatus``. With a single script run in your terminal you will available to check every astronomical service status (also their common mirrors.)
+
 
 ## Features
 - **No external dependencies**: Just runs out of the box with standar Python ($\ge 3.9$, or $\ge 3.7$ with `from __future__ import annotations`)
