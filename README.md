@@ -67,3 +67,7 @@ Combine flags:
 ```bash
 astrostatus -m -t 4
 ```
+
+## AI Declaration
+
+Developed with AI assistance for Python standard library optimization and terminal UI formatting; all code and astronomical archive endpoints were reviewed and tested by the author.
